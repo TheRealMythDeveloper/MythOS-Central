@@ -97,11 +97,14 @@ gap:16px;}
 }
 
 .post-date {
+  margin-top: 20px;
     color: #829bad;
     font-size: 12px;
     margin-right: 10px;
 }
 .post-category {
+    margin-top: 20px;
+
     color: #438bb9;
     font-size: 12px;
     background: #e1f2ff;
