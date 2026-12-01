@@ -1,0 +1,49 @@
+body {
+  background: white;
+}
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+} 
+#title {  
+        text-align: center;  
+        font-family: cursive;  
+        font-weight: bold;  
+      }  
+
+      body {  
+        text-align: center;  
+        font-family: cursive;  
+        font-weight: light;  
+      }  
+
+      header {  
+        position: fixed;  
+        top: 0;  
+        width: 100%;  
+        background-color: #f8f9fa;  
+        display: flex;  
+        justify-content: space-between;  
+        align-items: center;  
+        padding: 10px 20px;
+        text-align: center;  
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  
+      }  
+
+      .nav-icon {  
+        font-size: 24px;  
+        cursor: pointer;  
+      }  
+
+      .search-bar input {  
+        padding: 5px;  
+        width: 200px;  
+        margin-right: 50px;
+        margin-left: -180px;
+      }  
+
+      main {  
+        margin-top: 60px; /* To avoid content being hidden behind the fixed header */  
+      }  
