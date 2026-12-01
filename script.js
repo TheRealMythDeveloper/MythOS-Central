@@ -46,3 +46,4 @@
     noResults.classList.toggle("hidden", visibleCount !== 0);
   });
   
+  
