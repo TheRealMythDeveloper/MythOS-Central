@@ -97,11 +97,11 @@ gap:16px;}
 }
      
 .post-date {
-  padding-top: 20px;
+  padding-top: 100px;
     color: #829bad;
     font-size: 12px;
     margin-right: 10px; 
-}
+} 
 .post-category {
   
     color: #438bb9; 
@@ -109,9 +109,9 @@ gap:16px;}
     background: #e1f2ff;
     padding: 4px 10px;
     border-radius: 20px;
-        padding-top: 20px;
+        padding-top: 100px;
 
-}
+} 
 
 .post h2{
     font-size: 23px;
