@@ -1,69 +1,98 @@
-<!DOCTYPE html>  
-<html>  
-  <!-- Hoping to upgrade and continue this later. -->  
-  <!-- Incoming updates are as follows. -->  
-  <!-- Buttons, Tags, and an interactive header. -->  
-   <!--Incoming updates are more than just what follows.
-   CSS changes, blog laayout and bookmarks, as well as plausible posting methods will be added soon.-->
 
-  <head>  
-    <meta charset="utf-8">   
-    <title>MythOS_Blog</title>  
-  
-    <link rel="stylesheet" href="style.css">  
-      
-   
-  </head>  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MythOS Central Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-  <body>  
+<body>
 
+    <header>
+        <div class="nav-icon">☰</div>
 
-    <a href="">|</a>
-    <header>  
-      
-      <div class="nav-icon">☰</div>  
+        <div id="title">
+            <h1>MythOS Central Blog</h1>
+        </div>
 
-      <div id="title"><h1>MythOS Central Blog</h1></div>  
-      <div class="search-bar">  
-        <input type="text" placeholder="Search...">  
-      </div>  
-    </header>  
-<!--current blog section..-->
-    <main>  
-      <h6 id="title">Started 11/30/26</h6>  
-      <hr>  
-      <h2 id="scratch">Scratch</h2>  
-      <h6>8/12/24</h6>  
-      <p>Beginning to code my boss battle fight. Using my own code and images to successfully base it off of Undertale, and bring a fun DIY theme. (This project won me the CAC 2024. <a href="#CAC 1">More below</a>)</p>  
-      <hr>  
-      <h2 id="replit/w3">Replit/w3schools</h2>  
-      <h6>6/13/24</h6>  
-      <p>I started a website for my school's coding club, and finished it. It has many pages, and is jointed between Replit and w3schools.</p>  
-      <hr>  
-      <h2 id="replit 1">Replit</h2>  
-      <h6>6/23/24</h6>  
-      <p>I am halfway through coding my Python teacher. It includes a lot of the basic coding essentials, and interactive coding sessions.</p>  
-      <hr>  
-      <h2 id="CAC 1">Congressional App Challenge</h2>  
-      <h6>6/27/24</h6>  
-      <p>Working on my webpage for the CAC, this is the second time. Hoping to make the leaderboard someday...
-        <br> 
-      </p>  
-      <h6>6/2/25</h6>
-      <p>UPDATE!!! <br>Ok... So I won!<br> https://www.congressionalappchallenge.us/24-ID02/
-        <br> I worked on a undertale boss battle fan game! I hope you can enjoy.
-        <br>
-        https://scratch.mit.edu/projects/1054906148/
-      </p>
-      <hr>
-      <h2 id="GitHub 1">GitHub Codespaces</h2>  
-      <h6>6/2/25</h6>  
-      <p>I decided to start using codespaces to code some projects.
-        <br> I'm making another submission for the CAC soon, it'll be called the existentialism project! It'll be a fun webpage.
-      </p>  
-      <hr>  
-      <h3>More coming soon!</h3>  
-      <hr>  
-    </main>  
-  </body>  
-</html>  
+        <div class="search-bar">
+            <input id="searchInput" type="text" placeholder="Search articles...">
+        </div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>MythOS Journal</h2>
+            <p>A collection of projects, ideas, and things I've made.</p>
+        </section>
+
+        <section id="articleView" class="article-view hidden">
+            <button id="backButton">← Back to articles</button>
+            <div id="fullArticle"></div>
+        </section> 
+
+<section id="blogFeed">
+
+            <div id="articles">
+
+                <!-- Add new articles using this template -->
+
+                <article class="post" data-date="2026-12-01" data-category="Development">
+                    <div class="post-preview">
+                        <span class="post-date">12/01/26</span>
+                        <span class="post-category">Development</span>
+                        <h2>Building MythOS Central</h2>
+                        <p>Starting work on a new personal blog. A place to document projects, ideas, and progress.</p>
+                        <span class="read-more">READ ARTICLE ↗</span>
+                    </div>
+
+                    <div class="post-content">
+                        <p>Welcome to MythOS Central!</p>
+                        <p>This is where I'll be documenting my projects, experiments, and other things I work on.</p>
+                        <p>More updates coming soon.</p>
+                    </div>
+                </article>
+
+                <article class="post" data-date="2024-08-12" data-category="Projects">
+                    <div class="post-preview">
+                        <span class="post-date">8/12/24</span>
+                        <span class="post-category">Projects</span>
+                        <h2>Scratch</h2>
+                        <p>Beginning to code my boss battle fight. Using my own code and images to successfully base it off of Undertale.</p>
+                        <span class="read-more">READ ARTICLE ↗</span>
+                    </div>
+
+                    <div class="post-content">
+                        <p>I began working on my own boss battle game, inspired by Undertale.</p>
+                        <p>The project used custom code and images to create a fun DIY experience.</p>
+                        <p>This project eventually won me the Congressional App Challenge 2024!</p>
+                    </div>
+                </article>
+
+                <article class="post" data-date="2024-06-13" data-category="Projects">
+                    <div class="post-preview">
+          <span class="post-date">6/13/24</span>
+           <span class="post-category">Projects</span>
+           <h2>Replit / W3Schools</h2>
+         <p>I started a website for my school's coding club, and finished it. It has many pages.</p>
+        <span class="read-more">READ ARTICLE ↗</span>
+        </div>
+
+      <div class="post-content">
+       <p>I started developing a website for my school's coding club.</p>
+         <p>The website had multiple pages and was developed using Replit and W3Schools.</p>
+     </div>
+     </article>
+      </div>
+
+    <p id="noResults" class="hidden">No matching articles found.</p>
+
+    </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

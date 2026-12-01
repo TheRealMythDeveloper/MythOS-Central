@@ -1,20 +1,20 @@
 body {
   background: white;
 }
-p {
+p { 
   color: black;
 }
 h1 {
   font-weight: bold;
 } 
-#title {  
+#title {   
         text-align: center;  
         font-family: cursive;  
         font-weight: bold;  
       }  
 
       body {  
-        text-align: center;  
+        text-align: center;   
         font-family: cursive;  
         font-weight: light;  
       }  
