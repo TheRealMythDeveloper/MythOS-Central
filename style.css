@@ -1,5 +1,19 @@
+* {
+  box-sizing: border-box;
+}
 body {
-  background: white;
+   margin: 0;
+  padding: 0;
+  background:
+  radial-gradient(ellipse at 15% 10%, #d3edff 0%, transparent 45%),
+  radial-gradient(ellipse at 85% 70%, #d9f1ff 0%, transparent 45%),
+  #edf7ff;
+  color: #26394b;
+  font-family: cursive;
+  text-align: center;
+  min-height: 100vh;
+  margin:0;
+  padding: 0;
 }
 p { 
   color: black;
@@ -12,25 +26,181 @@ h1 {
         font-family: cursive;  
         font-weight: bold;  
       }  
+      #title h1 {   
+        text-align: center;  
+        font-family: cursive;
+        font-size:25px;
+        margin:0;
 
+        font-weight: bold;  
+      }  .nav-icon{
+        font-size: 25px;
+        cursor:pointer;
+      }
       body {  
         text-align: center;   
         font-family: cursive;  
         font-weight: light;  
       }  
+.search-bar input {
+  width: 190px;
+  padding: 10px 13px;
+  border-radius: 12px;
+  border: 1px solid #d2e9f8;
+  outline: none;
+  background: rgba(255, 255, 255, 0.75);
+  font-family: inherit;
+  font-size: 14px;
+}
+.search-bar input:focus {
+  border-color: #83c5ed;
+  box-shadow: 0 0 101px rgba(131, 197, 237, 0.2);
 
-      header {  
-        position: fixed;  
-        top: 0;  
-        width: 100%;  
-        background-color: #f8f9fa;  
-        display: flex;  
-        justify-content: space-between;  
-        align-items: center;  
-        padding: 10px 20px;
-        text-align: center;  
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  
-      }  
+}
+main {
+  max-width:  850px;
+  margin:0 auto;
+  padding: 120px 20px 60px;
+}
+.intro {
+  margin-bottom: 35px;
+
+}
+.intro h2 {
+  font-size: 34px;
+  margin-bottom: 5px;
+
+}
+.intro p {
+  color:#718da5;
+  font-size:15px;
+}
+#articles {
+  display:flex;
+  flex-direction: column;
+gap:16px;}
+.post {
+  text-align: left;
+  padding: 21px 25px;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(93, 153, 194, 0.09);
+  backdrop-filter: blur(12px);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  cursor: pointer;
+}
+.post:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 9px 25px rgba(93, 153, 194, 0.16);
+}
+
+.post-date {
+    color: #829bad;
+    font-size: 12px;
+    margin-right: 10px;
+}
+.post-category {
+    color: #438bb9;
+    font-size: 12px;
+    background: #e1f2ff;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.post h2{
+    font-size: 23px;
+    margin: 12px 0 7px;
+    color: #294d69;
+}
+.post p{
+    color: #607b91;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.65;
+}
+.read-more {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #559ac6;
+}
+.article-view {
+    text-align: left;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(93, 153, 194, 0.12);
+    backdrop-filter: blur(15px);
+}
+.article-view h1 {
+    color: #294d69;
+    font-size: 32px;
+}
+.article-view p {
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    color: #526c80;
+}
+#backButton {
+    border: 1px solid #c9e4f5;
+    border-radius: 10px;
+    background: #e7f4ff;
+    padding: 9px 14px;
+    color: #477fa5;
+    font-family: inherit;
+    cursor: pointer;
+}
+#backButton:hover {
+    background: #d6edff;
+}
+.hidden {
+    display: none !important;
+}
+#noResults{
+    color: #718da5;
+    padding: 25px;
+}
+@media (max-width: 600px) {
+    header {
+        padding: 10px;
+        gap: 8px;
+    }
+    #title h1 {
+        font-size: 17px;
+    }
+    .search-bar input {
+        width: 115px;
+        margin: 0;
+    }
+    main {
+        padding: 110px 13px 40px;
+    }
+    .post {
+        padding: 17px;
+    }
+}
+    header {
+    position: fixed;
+    top: 12px;
+    left: 2%;
+    width: 96%;
+    min-height: 75px;
+    padding: 10px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.62);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(89, 157, 205, 0.12);
+    z-index: 10;
+}
 
       .nav-icon {  
         font-size: 24px;  
