@@ -11,12 +11,12 @@
 
   });
   posts.forEach(post => articles.appendChild(post));
-
-  posts.forEach(post => {
+  
+  posts.forEach(post => { 
     post.addEventListener("click", () => {
         const title = post.querySelector("h2").textContent;
         const date = post.querySelector(".post-date").textContent;
-        const catagory = post.dataset.catagory;
+        const catagory = post.dataset.catagory; 
         const content = post.querySelector(".post-content").innerHTML;
         fullArticle.innerHTML = ` <span class="post-date">${date}</span>
         <span class ="post-catagory">${catagory}</span>
