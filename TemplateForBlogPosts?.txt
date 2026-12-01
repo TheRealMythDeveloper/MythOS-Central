@@ -1,0 +1,14 @@
+<article class="post" data-date="2026-12-02" data-category="Projects">
+    <div class="post-preview">
+        <span class="post-date">12/02/26</span>
+        <span class="post-category">Projects</span>
+        <h2>My New Project</h2>
+        <p>A short description </p>
+        <span class="read-more">READ ARTICLE ↗</span>
+    </div>
+
+    <div class="post-content">
+        <p>Full article.</p>
+        <p>Paragraph</p>
+    </div>
+</article>
