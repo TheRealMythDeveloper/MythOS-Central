@@ -18,10 +18,14 @@
         const date = post.querySelector(".post-date").textContent;
         const catagory = post.dataset.catagory; 
         const content = post.querySelector(".post-content").innerHTML;
-        fullArticle.innerHTML = ` <span class="post-date">${date}</span>
-        <span class ="post-catagory">${catagory}</span>
-        <h1>${title}</h1>
-        ${content}`;
+  fullArticle.innerHTML = `
+    <div class="article-meta">
+        <span class="post-date">${date}</span>
+        <span class="post-catagory">${catagory}</span>
+    </div>
+    <h1>${title}</h1>
+    ${content}
+`;
         blogFeed.classList.add("hidden");
         document.querySelector(".intro").classList.add("hidden");
         articleVeiw.classList.remove("hidden");
