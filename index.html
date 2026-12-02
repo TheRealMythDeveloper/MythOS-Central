@@ -1,5 +1,5 @@
 
-<!DOCTYPE html>
+<!DOCTYPE html> 
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -11,7 +11,7 @@
 <body>
 
     <header>
-        <div class="nav-icon">☰</div>
+        <div class="nav-icon" id="nav-icon">☰</div>
 
         <div id="title">
             <h1>MythOS Central Blog</h1>
@@ -21,8 +21,13 @@
             <input id="searchInput" type="text" placeholder="Search articles...">
         </div>
     </header>
-
-    <main>
+<aside id="Nav" class="sidebar hidden">
+    <h2>Repository Posts</h2>
+    <div id="repoPostList">
+        Loading posts...
+    </div>
+</aside>
+    <main> 
         <section class="intro">
             <h2>MythOS Journal</h2>  
             <p>A collection of projects, ideas, and things I've made.</p>
@@ -33,9 +38,9 @@
             <div id="fullArticle"></div>
         </section> 
     
-<section id="blogFeed">
+<section id="blogFeed"> 
    
-            <div id="articles"> 
+            <div id="articles">  
               
               <article class="post" data-date="2026-12-01" data-catagory="Life">
                     <div class="post-preview"> 
