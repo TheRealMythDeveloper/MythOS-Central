@@ -223,3 +223,8 @@ gap:16px;}
     margin-top: 25px;
     margin-bottom: 15px;
 }
+
+
+.post-content {
+    display: none;
+}
