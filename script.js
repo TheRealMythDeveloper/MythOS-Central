@@ -39,7 +39,7 @@
     window.scrollTo(0,0);
   });
   searchInput.addEventListener("input", () => {
-    const query = searchInput.value.toLowerCase().trim();
+    const query = searchInput.value.toLowerCase().trim(); 
     let visibleCount = 0;
     posts.forEach(post => {
         const matches = post.textContent.toLowerCase().includes(query);
@@ -47,19 +47,72 @@
     if (matches) visibleCount++;
 
     });
-    noResults.classList.toggle("hidden", visibleCount !== 0);
+    noResults.classList.toggle("hidden", visibleCount !== 0); 
   });
-    
+     
 
   /*how to search though a class in boolean form? No clue. Is it possible? no clue.. but I can try!*/
   
-  const navbar = document.getElementById("nav-icon");
-  navbar.addEventListener("click", openNav);
+  const navbar = document.getElementById("nav-icon"); 
+  navbar.addEventListener("click", openNav); 
   function openNav() {
     const nav = document.getElementById("Nav");
-    nav.classList.remove("hidden");
+    nav.classList.remove("hidden"); 
     if (nav.class("hidden") !== true)
     {
         nav.classList.add("hidden")
     }
   }
+  function displayRepositoryPosts(importedPosts) {
+    const repoPostList = document.getElementById("repoPostList");
+    repoPostList.innerHTML = "";
+
+    const groups = {};
+
+    importedPosts.forEach(post => {
+        if (!groups[post.group]) {
+            groups[post.group] = [];
+        }
+
+        groups[post.group].push(post);
+    });
+    Object.keys(groups).sort().forEach(groupName =>{
+        const folder = document.createElement("details");
+        folder.className = "repo-folder";
+        const heading =document.createElement("summary");
+        heading.textContent = groupName;
+        const folderPosts = document.createElement("div");
+        folderPosts.className = "repo-folder-posts";
+        groups[groupName].sort((a, b) => {
+            return new Date(b.date) - new Date(a.date);
+        })
+        groups[groupName].forEach(post => {
+            const button = document.createElement("button");
+            button.className = "repo-post-link";
+            button.textContent =post.title;
+            button.addEventListener("click", () => {
+                fullArticle.innerHTML= `
+                    <div class="article-meta">
+                        <span class="post-date">${post.date || "Undated"}</span>
+                        <span class="post-catagory">${post.group}</span>
+                    </div>
+                    <h1>${post.title}</h1>
+                    <p>${post.preview}</p>
+                    ${post.content}
+                `;
+                blogFeed.classList.add("hidden");
+                document.querySelector(".intro").classList.add("hidden");
+                articleVeiw.classList.remove("hidden");
+                document.getElementById("Nav").classList.add("hidden");
+                window.scrollTo(0, 0);
+            });
+            folderPosts.appendChild(button);
+        });
+        folder.appendChild(heading);
+        folder.appendChild(folderPosts);
+        repoPostList.appendChild(folder);
+    });
+    if (importedPosts.length === 0) {
+        repoPostList.textContent = "No repository posts found.";
+    }
+}

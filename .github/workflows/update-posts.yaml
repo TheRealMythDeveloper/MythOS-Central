@@ -6,13 +6,13 @@ on:
 permissions:
   contents: write
 jobs:
-  update:
+  update: 
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Run scanner
+      - name: Run scanner 
         run: node scripts/build-repo-posts.js
         env:
           MYTHOS_SCANNER: ${{ secrets.MYTHOS_SCANNER }}
