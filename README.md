@@ -14,6 +14,7 @@ This is the center for my hackclub coding times. It's where I will be storing a 
 - That is a feature
 - also hosting my bad spelling.
 
+Access it here by itself [MythOS Central](https://therealmythdeveloper.github.io/MythOS-Central/index.html)
 # Some other things 
 I didn't feel like this one needed a formal readme. This felt like something that having a lighter tone would fit. So yeah. 
 
