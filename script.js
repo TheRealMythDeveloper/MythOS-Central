@@ -55,14 +55,10 @@
   
   const navbar = document.getElementById("nav-icon"); 
   navbar.addEventListener("click", openNav);  
-  function openNav() {
+function openNav() {
     const nav = document.getElementById("Nav");
-    nav.classList.remove("hidden"); 
-    if (nav.class("hidden") !== true)
-    {
-        nav.classList.add("hidden")
-    }
-  }
+    nav.classList.toggle("hidden");
+}
   function displayRepositoryPosts(importedPosts) {
     const repoPostList = document.getElementById("repoPostList");
     repoPostList.innerHTML = "";
@@ -117,8 +113,8 @@
     }
 }
 async function loadRepoPosts() {
-  const repoPostlist = document.getElementById("repoPostList");
-  repoPostList.textContext = "Loading Repo posts..";
+  const repoPostList = document.getElementById("repoPostList");
+repoPostList.textContent = "Loading Repo posts..";
   try {
     const response = await fetch(
         "https://raw.githubusercontent.com/TheRealMythDeveloper/MythOS-Central/main/repo-posts.json"
