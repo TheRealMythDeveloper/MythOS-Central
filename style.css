@@ -281,4 +281,17 @@ gap:16px;}
     background: #d6edff;
     border-color: #83c5ed;
 }
-     
+     .nav-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 26px;
+    color: #718da5;
+    cursor: pointer;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.nav-close:hover {
+    color: #294d69;
+    transform: rotate(90deg);
+}

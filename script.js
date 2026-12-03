@@ -55,6 +55,10 @@
   
   const navbar = document.getElementById("nav-icon"); 
   navbar.addEventListener("click", openNav);  
+  const closeNav = document.getElementById("nav-close");
+closeNav.addEventListener("click", () => {
+    document.getElementById("Nav").classList.add("hidden");
+});
 function openNav() {
     const nav = document.getElementById("Nav");
     nav.classList.toggle("hidden");
