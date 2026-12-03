@@ -54,7 +54,7 @@
   /*how to search though a class in boolean form? No clue. Is it possible? no clue.. but I can try!*/
   
   const navbar = document.getElementById("nav-icon"); 
-  navbar.addEventListener("click", openNav); 
+  navbar.addEventListener("click", openNav);  
   function openNav() {
     const nav = document.getElementById("Nav");
     nav.classList.remove("hidden"); 
@@ -85,7 +85,7 @@
         folderPosts.className = "repo-folder-posts";
         groups[groupName].sort((a, b) => {
             return new Date(b.date) - new Date(a.date);
-        })
+        });
         groups[groupName].forEach(post => {
             const button = document.createElement("button");
             button.className = "repo-post-link";
@@ -116,3 +116,21 @@
         repoPostList.textContent = "No repository posts found.";
     }
 }
+async function loadRepoPosts() {
+  const repoPostlist = document.getElementById("repoPostList");
+  repoPostList.textContext = "Loading Repo posts..";
+  try {
+    const response = await fetch(
+        "https://raw.githubusercontent.com/TheRealMythDeveloper/MythOS-Central/main/repo-posts.json"
+
+    );
+    if (!response.ok){
+      throw new Error("couldnt retrieve repositiory posts");
+    }
+    const importedPosts = await response.json();
+    displayRepositoryPosts(importedPosts);
+  } catch (error) {
+    repoPostlist.textContent = "couldnt load";
+    console.error(error);
+  }
+}loadRepoPosts();
