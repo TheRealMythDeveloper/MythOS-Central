@@ -16,7 +16,7 @@
     post.addEventListener("click", () => {
         const title = post.querySelector("h2").textContent;
         const date = post.querySelector(".post-date").textContent;
-        const catagory = post.dataset.catagory; 
+        const catagory = post.dataset.catagory;  
         const content = post.querySelector(".post-content").innerHTML;
   fullArticle.innerHTML = `
     <div class="article-meta">
@@ -129,4 +129,6 @@ repoPostList.textContent = "Loading Repo posts..";
     repoPostlist.textContent = "couldnt load";
     console.error(error);
   }
-}loadRepoPosts();
+}loadRepoPosts(); 
+
+    

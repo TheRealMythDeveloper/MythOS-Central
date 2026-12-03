@@ -50,7 +50,7 @@ for (const repo of repositories){
 if (repo.fork) continue;
 const tree = await githubFetch(
     `https://api.github.com/repos/${username}/${repo.name}/git/trees/${encodeURIComponent(repo.default_branch)}?recursive=1`
-);
+);    
 if (!tree.tree) continue;
     const files = tree.tree.filter(file =>
         file.type === "blob" &&
@@ -85,4 +85,4 @@ loadRepoPosts().then(posts => {
     );
 
 console.log(`Found ${posts.length} repository posts.`);
-});
+}); 
