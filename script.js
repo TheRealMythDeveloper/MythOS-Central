@@ -84,10 +84,10 @@ function openNav() {
         const folderPosts = document.createElement("div");
         folderPosts.className = "repo-folder-posts";
         groups[groupName].sort((a, b) => {
-            return new Date(b.date) - new Date(a.date);
-        });
-        groups[groupName].forEach(post => {
-            const button = document.createElement("button");
+            return new Date(b.date) - new Date(a.date);   
+        });  
+        groups[groupName].forEach(post => { 
+            const button = document.createElement("button"); 
             button.className = "repo-post-link";
             button.textContent =post.title;
             button.addEventListener("click", () => {
