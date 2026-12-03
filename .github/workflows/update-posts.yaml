@@ -25,5 +25,8 @@ jobs:
             echo "No changes found."
           else
             git commit -m "Update MythOS posts"
+                  - name: Pull latest changes
+        run: |
+          git pull --rebase origin main
            git push
           fi
