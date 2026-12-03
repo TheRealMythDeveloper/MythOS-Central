@@ -49,7 +49,7 @@
     });
     noResults.classList.toggle("hidden", visibleCount !== 0);
   });
-   
+    
 
   /*how to search though a class in boolean form? No clue. Is it possible? no clue.. but I can try!*/
   
