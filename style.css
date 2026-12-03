@@ -223,8 +223,42 @@ gap:16px;}
     margin-top: 25px;
     margin-bottom: 15px;
 }
-
-
 .post-content {
     display: none;
+}
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 280px;
+    height: 100vh;
+    padding: 25px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background: white;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.12);
+    z-index: 100;
+    text-align: left;
+}
+
+.sidebar.hidden {
+    display: none;
+}
+.repo-folder {
+    margin: 12px 0;
+}
+.repo-folder summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+.repo-folder-posts {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 0 8px 12px;
+    gap: 6px;
+}
+
+.repo-post-link {
+    cursor: pointer;
+    text-align: left;
 }
