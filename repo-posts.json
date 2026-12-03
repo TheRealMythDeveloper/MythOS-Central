@@ -1,5 +1,12 @@
 [
   {
+    "title": "RepoPostTest 2",
+    "date": "2026-12-02",
+    "group": "Test Folder",
+    "preview": "Testing the automatic blog system, but different",
+    "content": "<p>I am testing things</p>\n\n<p>For my enjoyment</p>\n\n<hr> \n\n<p>These will stay I think i dont know</p>"
+  },
+  {
     "title": "RepoPostTest",
     "date": "2026-12-02",
     "group": "Test Folder",
